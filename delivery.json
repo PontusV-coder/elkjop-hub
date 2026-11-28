@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T09:55:17Z",
+  "updated": "2026-11-28T18:00:05Z",
   "campaigns": {
     "1176": {
       "name": "Elgiganten SE – AON Juni",
@@ -203,29 +203,29 @@
       "products": {
         "A.E": {
           "booked": 134537.28,
-          "delivered": 101411.66,
-          "pct": 75.4,
-          "impressions": 695091,
-          "clicks": 835,
+          "delivered": 102123.35,
+          "pct": 75.9,
+          "impressions": 699969,
+          "clicks": 845,
           "ctr": 0.12,
           "_units": 922139.0
         },
         "ROC": {
           "booked": 285156.48,
-          "delivered": 228238.43,
-          "pct": 80.0,
-          "impressions": 1564381,
-          "clicks": 5119,
-          "ctr": 0.33,
+          "delivered": 235626.22,
+          "pct": 82.6,
+          "impressions": 1615018,
+          "clicks": 5245,
+          "ctr": 0.32,
           "_units": 1954506.0
         },
         "Welcome Page": {
           "booked": 499276.22,
-          "delivered": 396894.53,
-          "pct": 79.5,
-          "impressions": 689053,
-          "clicks": 13295,
-          "ctr": 1.93,
+          "delivered": 408407.04,
+          "pct": 81.8,
+          "impressions": 709040,
+          "clicks": 13622,
+          "ctr": 1.92,
           "_units": 866799.0
         }
       }
@@ -557,19 +557,19 @@
       "products": {
         "Welcome Page": {
           "booked": 255679.81,
-          "delivered": 210120.46,
-          "pct": 82.2,
-          "impressions": 372554,
-          "clicks": 6671,
-          "ctr": 1.79,
+          "delivered": 216768.32,
+          "pct": 84.8,
+          "impressions": 384341,
+          "clicks": 6846,
+          "ctr": 1.78,
           "_units": 453333.0
         },
         "ROC": {
           "booked": 383519.94,
-          "delivered": 316436.66,
-          "pct": 82.5,
-          "impressions": 2215052,
-          "clicks": 4222,
+          "delivered": 324594.53,
+          "pct": 84.6,
+          "impressions": 2272157,
+          "clicks": 4322,
           "ctr": 0.19,
           "_units": 2684634.0
         }
